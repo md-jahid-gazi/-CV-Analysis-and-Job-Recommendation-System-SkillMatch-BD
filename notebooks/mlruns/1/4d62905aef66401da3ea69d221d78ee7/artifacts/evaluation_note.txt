@@ -1,0 +1,1 @@
+Unsupervised retrieval baseline; no ground-truth ranking labels supplied, so no accuracy is claimed.
